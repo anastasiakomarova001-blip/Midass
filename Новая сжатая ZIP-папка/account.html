@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Личный кабинет — MIDAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">MIDAS</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html#promotions" class="nav-link promo">Акции <span class="hot">🔥</span></a>
+                <div class="nav-item">
+                    <a href="hot.html" class="nav-link has-caret">Горячее</a>
+                    <div class="nav-dropdown">
+                        <a href="hot.html" class="dropdown-link">Горячие блюда</a>
+                        <a href="index.html#soups" class="dropdown-link">Супы</a>
+                        <a href="khinkali.html" class="dropdown-link">Хинкали</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="index.html#cold" class="nav-link has-caret">Холодное</a>
+                    <div class="nav-dropdown">
+                        <a href="index.html#cold-apps" class="dropdown-link">Закуски</a>
+                        <a href="index.html#salads" class="dropdown-link">Салаты</a>
+                    </div>
+                </div>
+                <a href="index.html#bakery" class="nav-link">Свежая выпечка</a>
+                <a href="desserts.html" class="nav-link">Десерты</a>
+                <a href="index.html#drinks" class="nav-link">Напитки</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn"><span class="i i-search"></span></button>
+                <button class="icon-btn" id="accountBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5"></circle>
+                        <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                        <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                        <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                    </svg>
+                    <span class="badge" id="cartBadge">0</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero-inner">
+            <div class="container">
+                <h1 class="section-title" style="font-size:64px;margin:10px 0 18px 0;">Личный кабинет</h1>
+                <nav class="breadcrumbs" style="color:#9aa4b2;font-size:14px;">
+                    <a href="index.html">Главная</a> / <span>Личный кабинет</span>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section account-section">
+            <div class="container">
+                <div class="account-layout">
+                    <!-- Profile Sidebar -->
+                    <aside class="account-sidebar">
+                        <div class="profile-card">
+                            <div class="profile-avatar">
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="8" r="3.5"></circle>
+                                    <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                                </svg>
+                            </div>
+                            <h2 class="profile-name" id="profileName">Гость</h2>
+                            <p class="profile-email" id="profileEmail">example@email.com</p>
+                            <button class="btn btn-small" id="editProfileBtn">Редактировать</button>
+                        </div>
+                        
+                        <nav class="account-nav">
+                            <a href="#profile" class="account-nav-link active" data-tab="profile">
+                                <span>Профиль</span>
+                            </a>
+                            <a href="#orders" class="account-nav-link" data-tab="orders">
+                                <span>Мои заказы</span>
+                            </a>
+                            <a href="#favorites" class="account-nav-link" data-tab="favorites">
+                                <span>Избранное</span>
+                            </a>
+                            <a href="#settings" class="account-nav-link" data-tab="settings">
+                                <span>Настройки</span>
+                            </a>
+                            <a href="#logout" class="account-nav-link logout" id="logoutBtn">
+                                <span>Выход</span>
+                            </a>
+                        </nav>
+                    </aside>
+
+                    <!-- Main Content -->
+                    <div class="account-content">
+                        <!-- Profile Tab -->
+                        <div class="account-tab active" id="profileTab">
+                            <h2 class="tab-title">Профиль</h2>
+                            <div class="account-card">
+                                <form class="profile-form" id="profileForm">
+                                    <div class="form-group">
+                                        <label class="form-label">Имя</label>
+                                        <input type="text" class="form-input" id="profileNameInput" placeholder="Введите имя" value="Гость">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Телефон</label>
+                                        <input type="tel" class="form-input" id="profilePhoneInput" placeholder="+7 (999) 123-45-67" value="+7 (999) 123-45-67">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Email</label>
+                                        <input type="email" class="form-input" id="profileEmailInput" placeholder="example@email.com" value="example@email.com">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Адрес доставки</label>
+                                        <textarea class="form-input" id="profileAddressInput" placeholder="Введите адрес доставки" rows="3"></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Сохранить изменения</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Orders Tab -->
+                        <div class="account-tab" id="ordersTab">
+                            <h2 class="tab-title">Мои заказы</h2>
+                            <div class="orders-list" id="ordersList">
+                                <div class="order-card">
+                                    <div class="order-header">
+                                        <div class="order-info">
+                                            <span class="order-number">Заказ #12345</span>
+                                            <span class="order-date">15 января 2025</span>
+                                        </div>
+                                        <div class="order-status status-completed">Выполнен</div>
+                                    </div>
+                                    <div class="order-items">
+                                        <div class="order-item">
+                                            <span class="item-name">Хачапури по-аджарски</span>
+                                            <span class="item-quantity">x2</span>
+                                            <span class="item-price">980 Р</span>
+                                        </div>
+                                        <div class="order-item">
+                                            <span class="item-name">Хинкали традиционные</span>
+                                            <span class="item-quantity">x1</span>
+                                            <span class="item-price">495 Р</span>
+                                        </div>
+                                    </div>
+                                    <div class="order-footer">
+                                        <span class="order-total">Итого: 1475 Р</span>
+                                        <button class="btn btn-small">Повторить заказ</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="order-card">
+                                    <div class="order-header">
+                                        <div class="order-info">
+                                            <span class="order-number">Заказ #12344</span>
+                                            <span class="order-date">12 января 2025</span>
+                                        </div>
+                                        <div class="order-status status-delivered">Доставлен</div>
+                                    </div>
+                                    <div class="order-items">
+                                        <div class="order-item">
+                                            <span class="item-name">Стейк из лосося с овощами</span>
+                                            <span class="item-quantity">x1</span>
+                                            <span class="item-price">1200 Р</span>
+                                        </div>
+                                    </div>
+                                    <div class="order-footer">
+                                        <span class="order-total">Итого: 1200 Р</span>
+                                        <button class="btn btn-small">Повторить заказ</button>
+                                    </div>
+                                </div>
+
+                                <div class="empty-state" id="ordersEmpty" style="display:none;">
+                                    <p>У вас пока нет заказов</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Favorites Tab -->
+                        <div class="account-tab" id="favoritesTab">
+                            <h2 class="tab-title">Избранное</h2>
+                            <div class="favorites-grid" id="favoritesGrid">
+                                <div class="empty-state">
+                                    <p>В избранном пока ничего нет</p>
+                                    <a href="index.html" class="btn btn-primary" style="margin-top:16px;">Перейти в меню</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Settings Tab -->
+                        <div class="account-tab" id="settingsTab">
+                            <h2 class="tab-title">Настройки</h2>
+                            <div class="account-card">
+                                <div class="settings-group">
+                                    <h3 class="settings-title">Уведомления</h3>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <span class="setting-label">Email уведомления</span>
+                                            <span class="setting-desc">Получать уведомления о заказах на email</span>
+                                        </div>
+                                        <label class="toggle">
+                                            <input type="checkbox" checked>
+                                            <span class="toggle-slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <span class="setting-label">SMS уведомления</span>
+                                            <span class="setting-desc">Получать SMS о статусе доставки</span>
+                                        </div>
+                                        <label class="toggle">
+                                            <input type="checkbox">
+                                            <span class="toggle-slider"></span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="settings-group">
+                                    <h3 class="settings-title">Приватность</h3>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <span class="setting-label">Показывать профиль</span>
+                                            <span class="setting-desc">Разрешить другим видеть ваш профиль</span>
+                                        </div>
+                                        <label class="toggle">
+                                            <input type="checkbox" checked>
+                                            <span class="toggle-slider"></span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="settings-group">
+                                    <h3 class="settings-title">Данные</h3>
+                                    <button class="btn btn-small" style="background:#e63946;color:#fff;">Удалить аккаунт</button>
+                                    <p class="settings-warning">Это действие нельзя отменить</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="logo">MIDAS</a><p class="muted"> © 2025 MIDAS. Все права защищены.</p></div>
+            <nav class="footer-links"><a href="index.html#menu">Меню</a><a href="index.html#delivery">Доставка</a><a href="index.html#promotions">Акции</a><a href="feedback.html">Обратная связь</a><a href="index.html#contacts">Контакты</a></nav>
+            <div class="footer-contact"><a class="phone" href="tel:+74956416729">+7 (495) 641-67-29</a><p class="muted">Москва, 10:00–22:00</p></div>
+        </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header"><h3>Корзина</h3><button class="close-cart" id="closeCart">&times;</button></div>
+            <div class="cart-items" id="cartItems"><p class="empty-cart">Корзина пуста</p></div>
+            <div class="cart-footer"><div class="cart-total"><strong>Итого: <span id="cartTotal">0 ₽</span></strong></div><button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button></div>
+        </div>
+    </div>
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Поиск блюд</h3>
+                <button class="close-search" id="closeSearch">&times;</button>
+            </div>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Введите название блюда..." autocomplete="off">
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-placeholder">Начните вводить название блюда для поиска</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script>
+        // Account page functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            // Tab switching
+            const navLinks = document.querySelectorAll('.account-nav-link[data-tab]');
+            const tabs = document.querySelectorAll('.account-tab');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const tabId = link.dataset.tab;
+                    
+                    // Update nav
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    link.classList.add('active');
+                    
+                    // Update tabs
+                    tabs.forEach(t => t.classList.remove('active'));
+                    document.getElementById(tabId + 'Tab').classList.add('active');
+                });
+            });
+            
+            // Profile form
+            const profileForm = document.getElementById('profileForm');
+            if (profileForm) {
+                profileForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('profileNameInput').value;
+                    const email = document.getElementById('profileEmailInput').value;
+                    const phone = document.getElementById('profilePhoneInput').value;
+                    
+                    // Save to localStorage
+                    localStorage.setItem('userName', name);
+                    localStorage.setItem('userEmail', email);
+                    localStorage.setItem('userPhone', phone);
+                    
+                    // Update profile display
+                    document.getElementById('profileName').textContent = name;
+                    document.getElementById('profileEmail').textContent = email;
+                    
+                    // Show toast
+                    if (window.showToast) {
+                        showToast('Профиль сохранен');
+                    } else {
+                        alert('Профиль сохранен');
+                    }
+                });
+            }
+            
+            // Load saved profile
+            const savedName = localStorage.getItem('userName');
+            const savedEmail = localStorage.getItem('userEmail');
+            const savedPhone = localStorage.getItem('userPhone');
+            
+            if (savedName) {
+                document.getElementById('profileName').textContent = savedName;
+                document.getElementById('profileNameInput').value = savedName;
+            }
+            if (savedEmail) {
+                document.getElementById('profileEmail').textContent = savedEmail;
+                document.getElementById('profileEmailInput').value = savedEmail;
+            }
+            if (savedPhone) {
+                document.getElementById('profilePhoneInput').value = savedPhone;
+            }
+            
+            // Logout
+            const logoutBtn = document.getElementById('logoutBtn');
+            if (logoutBtn) {
+                logoutBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    if (confirm('Вы уверены, что хотите выйти?')) {
+                        localStorage.removeItem('userName');
+                        localStorage.removeItem('userEmail');
+                        localStorage.removeItem('userPhone');
+                        window.location.href = 'index.html';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MIDAS — Десерты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="hot-page">
+    <header class="site-header" id="header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">MIDAS</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html#promotions" class="nav-link promo">Акции <span class="hot">🔥</span></a>
+                <div class="nav-item">
+                    <a href="hot.html" class="nav-link has-caret">Горячее</a>
+                    <div class="nav-dropdown">
+                        <a href="hot.html" class="dropdown-link">Горячие блюда</a>
+                        <a href="index.html#soups" class="dropdown-link">Супы</a>
+                        <a href="khinkali.html" class="dropdown-link">Хинкали</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="index.html#cold" class="nav-link has-caret">Холодное</a>
+                    <div class="nav-dropdown">
+                        <a href="index.html#cold-apps" class="dropdown-link">Закуски</a>
+                        <a href="index.html#salads" class="dropdown-link">Салаты</a>
+                    </div>
+                </div>
+                <a href="index.html#bakery" class="nav-link">Свежая выпечка</a>
+                <a href="desserts.html" class="nav-link active">Десерты</a>
+                <a href="index.html#drinks" class="nav-link">Напитки</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn"><span class="i i-search"></span></button>
+                <button class="icon-btn" id="accountBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5"></circle>
+                        <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                        <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                        <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                    </svg>
+                    <span class="badge" id="cartBadge">0</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero-inner">
+            <div class="container">
+                <h1 class="section-title" style="font-size:64px;margin:10px 0 18px 0;">Десерты</h1>
+                <nav class="breadcrumbs" style="color:#9aa4b2;font-size:14px;">
+                    <a href="index.html">Главная</a> / <span>Десерты</span>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section" id="menu">
+            <div class="container">
+                <div class="cards-grid">
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group.png" alt="Наполеон" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Наполеон</h3>
+                            <p class="product-meta">Классический торт из тонких слоёв теста с нежным заварным кремом. Легендарный десерт по традиционному рецепту</p>
+                            <div class="product-row"><span class="product-price">320 Р</span><button class="btn add-to-cart" data-name="Наполеон" data-price="320">В корзину</button></div>
+                        </div>
+                    </article>
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group (5).png" alt="Медовик" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Медовик</h3>
+                            <p class="product-meta">Нежный торт из медовых коржей со сметанным кремом. Аппетитный десерт с насыщенным медовым вкусом</p>
+                            <div class="product-row"><span class="product-price">350 Р</span><button class="btn add-to-cart" data-name="Медовик" data-price="350">В корзину</button></div>
+                        </div>
+                    </article>
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group (2).png" alt="Тирамису" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Тирамису</h3>
+                            <p class="product-meta">Итальянский десерт с кофе, маскарпоне и сабельными бисквитами. Невероятно воздушный и изысканный</p>
+                            <div class="product-row"><span class="product-price">420 Р</span><button class="btn add-to-cart" data-name="Тирамису" data-price="420">В корзину</button></div>
+                        </div>
+                    </article>
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group (15).png" alt="Чизкейк" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Чизкейк</h3>
+                            <p class="product-meta">Классический чизкейк с нежным творожным кремом на песочной основе. Подаётся с ягодным соусом</p>
+                            <div class="product-row"><span class="product-price">380 Р</span><button class="btn add-to-cart" data-name="Чизкейк" data-price="380">В корзину</button></div>
+                        </div>
+                    </article>
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group (16).png" alt="Павлова" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Павлова</h3>
+                            <p class="product-meta">Воздушный десерт из меренги со свежими ягодами и взбитыми сливками. Легкий и освежающий</p>
+                            <div class="product-row"><span class="product-price">290 Р</span><button class="btn add-to-cart" data-name="Павлова" data-price="290">В корзину</button></div>
+                        </div>
+                    </article>
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group (17).png" alt="Шоколадный фондан" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Шоколадный фондан</h3>
+                            <p class="product-meta">Тёплый шоколадный кекс с жидкой начинкой. Подаётся с шариком ванильного мороженого</p>
+                            <div class="product-row"><span class="product-price">340 Р</span><button class="btn add-to-cart" data-name="Шоколадный фондан" data-price="340">В корзину</button></div>
+                        </div>
+                    </article>
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group (18).png" alt="Крем-брюле" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Крем-брюле</h3>
+                            <p class="product-meta">Нежный заварной крем с хрустящей карамельной корочкой. Классический французский десерт</p>
+                            <div class="product-row"><span class="product-price">310 Р</span><button class="btn add-to-cart" data-name="Крем-брюле" data-price="310">В корзину</button></div>
+                        </div>
+                    </article>
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group (6).png" alt="Эклер" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Эклер с заварным кремом</h3>
+                            <p class="product-meta">Воздушное пирожное из заварного теста с нежным заварным кремом и глазурью. 2 шт</p>
+                            <div class="product-row"><span class="product-price">180 Р</span><button class="btn add-to-cart" data-name="Эклер с заварным кремом" data-price="180">В корзину</button></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="logo">MIDAS</a><p class="muted"> © 2025 MIDAS. Все права защищены.</p></div>
+            <nav class="footer-links"><a href="index.html#menu">Меню</a><a href="index.html#delivery">Доставка</a><a href="index.html#promotions">Акции</a><a href="feedback.html">Обратная связь</a><a href="index.html#contacts">Контакты</a></nav>
+            <div class="footer-contact"><a class="phone" href="tel:+74956416729">+7 (495) 641-67-29</a><p class="muted">Москва, 10:00–22:00</p></div>
+        </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header"><h3>Корзина</h3><button class="close-cart" id="closeCart">&times;</button></div>
+            <div class="cart-items" id="cartItems"><p class="empty-cart">Корзина пуста</p></div>
+            <div class="cart-footer"><div class="cart-total"><strong>Итого: <span id="cartTotal">0 ₽</span></strong></div><button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button></div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Поиск блюд</h3>
+                <button class="close-search" id="closeSearch">&times;</button>
+            </div>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Введите название блюда..." autocomplete="off">
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-placeholder">Начните вводить название блюда для поиска</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

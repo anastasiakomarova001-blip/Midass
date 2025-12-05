@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MIDAS — Доставка готовых блюдґ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">MIDAS</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="#promotions" class="nav-link promo">Акции <span class="hot">🔥</span></a>
+                <div class="nav-item">
+                    <a href="hot.html" class="nav-link has-caret">Горячее</a>
+                    <div class="nav-dropdown">
+                        <a href="hot.html" class="dropdown-link active">Горячие блюда</a>
+                        <a href="#soups" class="dropdown-link">Супы</a>
+                        <a href="khinkali.html" class="dropdown-link">Хинкали</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="#cold" class="nav-link has-caret">Холодное</a>
+                    <div class="nav-dropdown">
+                        <a href="#cold-apps" class="dropdown-link">Закуски</a>
+                        <a href="#salads" class="dropdown-link">Салаты</a>
+                    </div>
+                </div>
+                <a href="#bakery" class="nav-link">Свежая выпечка</a>
+                <a href="desserts.html" class="nav-link">Десерты</a>
+                <a href="#drinks" class="nav-link">Напитки</a>
+            </nav>
+            <div class="header-actions">
+                <a href="admin.html" class="icon-btn admin-btn" title="Административная панель">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <path d="M2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+                <button class="icon-btn" id="searchBtn"><span class="i i-search"></span></button>
+                <button class="icon-btn" id="accountBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5"></circle>
+                        <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                        <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                        <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                    </svg>
+                    <span class="badge" id="cartBadge">0</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-media">
+                    <img class="hero-img" alt="Горячее блюдо" src="C:\Users\123\Desktop\Mask Group (1).png" />
+                    <div class="cta-card">
+                        <div class="cta-text"><strong>Стейк из лосося с овощами</strong><span>Нежный стейк дикого лосося,пропитанный соком и ароматом слегка обжаренных фермерских овощей</span></div>
+                        <div class="cta-price">
+                            <span class="price">1200Р</span>
+                            <button class="btn btn-small add-to-cart" data-name="Стейк из лосося с овощами" data-price="1200">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="menu">
+            <div class="container">
+                <h2 class="section-title">Популярные блюда</h2>
+                <div class="cards-grid">
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group.png" alt="Хачапури по аджарски" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Хачапури по аджарски</h3>
+                            <p class="product-meta">Хачапури "Лодочка" с начинкой из расплавленного сыра сулугуни, яйца и масла. 430 г</p>
+                            <div class="product-row"><span class="product-price">490 Р</span><button class="btn add-to-cart" data-name="Хачапури по-аджарски" data-price="490">В корзину</button></div>
+                        </div>
+                    </article>
+                    <article class="card product">
+                        <div class="product-media"><img src="C:\Users\123\Desktop\Mask Group (2).png" alt= "Хинкали традиционные" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3 class="product-title">Хинкали традиционные (6шт)</h3>
+                            <p class="product-meta">Пряные хинкали с начинкой из ароматной баранины со специями. 350 г</p>
+                            <div class="product-row"><span class="product-price">495 Р</span><button class="btn add-to-cart" data-name="Хинкали традиционные" data-price="495">В корзину</button></div>
+                        </div>
+                    </article>
+                   <article class="card product">
+  <div class="product-media">
+    <img src="C:\Users\123\Desktop\Mask Group (3).png" alt="Хинкали традиционные (6шт)" loading="lazy" />
+  </div>
+  <div class="product-body">
+    <h3 class="product-title">Хинкали традиционные (6шт)</h3>
+    <p class="product-meta">Пряные хинкали с начинкой из ароматной баранины со специями. 350 г</p>
+    <div class="product-row"><span class="product-price">495 Р</span><button class="btn add-to-cart" data-name="Хинкали традиционные" data-price="495">В корзину</button></div>
+  </div>
+</article>
+
+<article class="card product">
+  <div class="product-media">
+    <img src="C:\Users\123\Desktop\Mask Group (4).png" alt="Хачапури по-мегрельски" loading="lazy" />
+  </div>
+  <div class="product-body">
+    <h3 class="product-title">Хачапури по-мегрельски</h3>
+    <p class="product-meta">Невероятно ароматная лепешка с сыром внутри и снаружи. 400 г</p>
+    <div class="product-row"><span class="product-price">490 Р</span><button class="btn add-to-cart" data-name="Хачапури по-мегрельски" data-price="490">В корзину</button></div>
+  </div>
+</article>
+
+<article class="card product">
+  <div class="product-media">
+    <img src="C:\Users\123\Desktop\Mask Group (5).png" alt="Ланч низкокалорийный" loading="lazy" />
+  </div>
+  <div class="product-body">
+    <h3 class="product-title">Ланч низкокалорийный</h3>
+    <p class="product-meta">Греческий йогурт с ягодами, 3 хинкали традиционные, салат цезарь, пирожки с уткой, морс. 520 г</p>
+    <div class="product-row"><span class="product-price">1148 Р</span><button class="btn add-to-cart" data-name="Ланч низкокалорийный" data-price="1148">В корзину</button></div>
+  </div>
+</article>
+
+<article class="card product">
+  <div class="product-media">
+    <img src="C:\Users\123\Desktop\Mask Group (6).png" alt="Котлета с картофелем по-деревенски" loading="lazy" />
+  </div>
+  <div class="product-body">
+    <h3 class="product-title">Котлета с картофелем по-деревенски</h3>
+    <p class="product-meta">По семейному рецепту: нежнейшее рубленое мясо с экологически чистыми фермерскими овощами. 380 г</p>
+    <div class="product-row"><span class="product-price">430 Р</span><button class="btn add-to-cart" data-name="Котлета с картофелем по-деревенски" data-price="430">В корзину</button></div>
+  </div>
+</article>
+
+<article class="card product">
+  <div class="product-media">
+    <img src="C:\Users\123\Desktop\Mask Group (7).png" alt="Хачапури по-аджарски" loading="lazy" />
+  </div>
+  <div class="product-body">
+    <h3 class="product-title">Хачапури по-аджарски</h3>
+    <p class="product-meta">Хачапури "Лодочка" с начинкой из расплавленного сыра сулугуни, яйца и масла</p>
+    <div class="product-row"><span class="product-price">470 Р</span><button class="btn add-to-cart" data-name="Хачапури по-аджарски" data-price="470">В корзину</button></div>
+  </div>
+</article>
+
+<article class="card product">
+  <div class="product-media">
+    <img src="C:\Users\123\Desktop\Mask Group (8).png" alt="Хачапури по-аджарски" loading="lazy" />
+  </div>
+  <div class="product-body">
+    <h3 class="product-title">Хачапури по-аджарски</h3>
+    <p class="product-meta">Хачапури "Лодочка" с начинкой из расплавленного сыра сулугуни, яйца и масла</p>
+    <div class="product-row"><span class="product-price">470 Р</span><button class="btn add-to-cart" data-name="Хачапури по-аджарски" data-price="470">В корзину</button></div>
+  </div>
+</article>
+
+                </div>
+            </div>
+        </section>
+        <section class="section menu-section" id="promotions">
+            <div class="container">
+                <h2 class="section-title">Меню</h2>
+                <div class="menu-grid">
+                    <a class="menu-tile promo red" href="index.html#promotions"><div class="promo-text"><strong>30%</strong><span>Акции</span></div></a>
+                    <a class="menu-tile" href="hot.html"><img src="C:\Users\123\Desktop\Mask Group (9).png" alt="Горячие блюда" loading="lazy" /><span>Горячие блюда</span></a>
+                    <a class="menu-tile" href="index.html#soups"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=800&auto=format&fit=crop" alt="Супы" loading="lazy" /><span>Супы‹</span></a>
+                    <a class="menu-tile" href="khinkali.html"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" alt="Хинкали" loading="lazy" /><span>Хинкали‹</span></a>
+                    <a class="menu-tile" href="index.html#cold-apps"><img src="https://images.unsplash.com/photo-1514995669114-6081e934b693?q=80&w=800&auto=format&fit=crop" alt="Холодные закуски" loading="lazy" /><span>Холодные закуски</span></a>
+                    <a class="menu-tile" href="index.html#salads"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=800&auto=format&fit=crop" alt="Салаты" loading="lazy" /><span>Салаты</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer" id="contacts">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="logo">MIDAS</a><p class="muted"> © 2025 MIDAS. Все права защищены.</p></div>
+            <nav class="footer-links"><a href="#menu">Меню</a><a href="#delivery">Доставка</a><a href="#promotions">Акции</a><a href="feedback.html">Обратная связь</a><a href="#contacts">Контакты</a></nav>
+            <div class="footer-contact"><a class="phone" href="tel:+74956416729">+7 (495) 641-67-29</a><p class="muted">Москва, 10:00–22:00</p></div>
+        </div>
+    </footer>
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header"><h3>Корзина</h3><button class="close-cart" id="closeCart">&times;</button></div>
+            <div class="cart-items" id="cartItems"><p class="empty-cart">Корзина пуста</p></div>
+            <div class="cart-footer"><div class="cart-total"><strong>Итого: <span id="cartTotal">0 ₽</span></strong></div><button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button></div>
+        </div>
+    </div>
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Поиск блюд</h3>
+                <button class="close-search" id="closeSearch">&times;</button>
+            </div>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Введите название блюда..." autocomplete="off">
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-placeholder">Начните вводить название блюда для поиска</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

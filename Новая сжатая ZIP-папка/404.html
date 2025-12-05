@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MIDAS — Страница не найдена</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">MIDAS</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html#promotions" class="nav-link promo">Акции <span class="hot">🔥</span></a>
+                <a href="index.html#menu" class="nav-link">Меню</a>
+                <a href="#" class="nav-link">Коллекции</a>
+                <a href="#" class="nav-link">Своя выпечка</a>
+                <a href="desserts.html" class="nav-link">Десерты</a>
+                <a href="index.html#drinks" class="nav-link">Напитки</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn"><span class="i i-search"></span></button>
+                <button class="icon-btn" id="accountBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5"></circle>
+                        <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                    </svg>
+                </button>
+                <a href="cart.html" class="icon-btn cart-btn" id="cartBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                        <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                        <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                    </svg>
+                    <span class="badge" id="cartBadge">1</span>
+                </a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="error-hero">
+            <div class="container">
+                <div class="error-content">
+                    <h1 class="error-code">404</h1>
+                    <p class="error-message">Страница не найдена.</p>
+                    <div class="error-actions">
+                        <a href="cart.html" class="error-btn error-btn-secondary">КОРЗИНА</a>
+                        <a href="index.html#promotions" class="error-btn error-btn-primary">АКЦИИ 🔥</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="logo">MIDAS</a>
+            </div>
+            <nav class="footer-links">
+                <a href="feedback.html">Обратная связь</a>
+                <a href="#">Доставка</a>
+                <a href="#">Оплата</a>
+                <a href="#">Контакты</a>
+            </nav>
+            <div class="footer-contact">
+                <a class="phone" href="tel:+74998416729">+7 (499) 841-67-29</a>
+                <p class="email">info@midas.net</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">© 2009-2023, ООО «МИДАС»</p>
+                    <div class="legal-links">
+                        <a href="#">Политика конфиденциальности</a>
+                        <a href="#">Пользовательское соглашение</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Поиск блюд</h3>
+                <button class="close-search" id="closeSearch">&times;</button>
+            </div>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Введите название блюда..." autocomplete="off">
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-placeholder">Начните вводить название блюда для поиска</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

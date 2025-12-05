@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MIDAS — Хинкали жаренные</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">MIDAS</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html#promotions" class="nav-link promo">Акции <span class="hot">🔥</span></a>
+                <div class="nav-item">
+                    <a href="hot.html" class="nav-link has-caret active">Горячее</a>
+                    <div class="nav-dropdown">
+                        <a href="hot.html" class="dropdown-link">Горячие блюда</a>
+                        <a href="#" class="dropdown-link">Супы</a>
+                        <a href="#" class="dropdown-link">Хинкали</a>
+                    </div>
+                </div>
+                <a href="index.html#cold" class="nav-link has-caret">Холодное</a>
+                <a href="index.html#bakery" class="nav-link">Свежая выпечка</a>
+                <a href="desserts.html" class="nav-link">Десерты</a>
+                <a href="index.html#drinks" class="nav-link">Напитки</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn"><span class="i i-search"></span></button>
+                <button class="icon-btn" id="accountBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5"></circle>
+                        <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                        <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                        <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                    </svg>
+                    <span class="badge" id="cartBadge">0</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="product-hero">
+            <div class="container">
+                <nav class="breadcrumbs">
+                    <a href="index.html">Главная</a> / 
+                    <a href="hot.html">Горячее</a> / 
+                    <span>Хинкали жаренные</span>
+                </nav>
+                <h1 class="product-title">Хинкали жаренные</h1>
+            </div>
+        </section>
+
+        <section class="product-detail">
+            <div class="container">
+                <div class="product-layout">
+                    <div class="product-image">
+                        <img src="C:\Users\123\Desktop\Mask Group (2).png" alt="Хинкали жаренные" />
+                    </div>
+                    <div class="product-info">
+                        <h2 class="variety-title">РАЗНОВИДНОСТЬ:</h2>
+                        <div class="variants">
+                            <div class="variant-card">
+                                <div class="variant-info">
+                                    <h3>С сыром</h3>
+                                    <span class="weight">80 г</span>
+                                </div>
+                                <div class="variant-controls">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus">-</button>
+                                        <span class="qty-value">1 шт</span>
+                                        <button class="qty-btn plus">+</button>
+                                    </div>
+                                    <span class="price">125 ₽</span>
+                                    <button class="add-btn add-to-cart" data-name="Хинкали с сыром" data-price="125">
+                                        <svg class="cart-icon" viewBox="0 0 24 24">
+                                            <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                                            <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                                            <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="variant-card">
+                                <div class="variant-info">
+                                    <h3>Традиционные</h3>
+                                    <span class="weight">80 г</span>
+                                </div>
+                                <div class="variant-controls">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus">-</button>
+                                        <span class="qty-value">1 шт</span>
+                                        <button class="qty-btn plus">+</button>
+                                    </div>
+                                    <span class="price">115 ₽</span>
+                                    <button class="add-btn add-to-cart" data-name="Хинкали традиционные" data-price="115">
+                                        <svg class="cart-icon" viewBox="0 0 24 24">
+                                            <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                                            <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                                            <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="variant-card">
+                                <div class="variant-info">
+                                    <h3>Из баранины с таркуном</h3>
+                                    <span class="weight">80 г</span>
+                                </div>
+                                <div class="variant-controls">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus">-</button>
+                                        <span class="qty-value">1 шт</span>
+                                        <button class="qty-btn plus">+</button>
+                                    </div>
+                                    <span class="price">125 ₽</span>
+                                    <button class="add-btn add-to-cart" data-name="Хинкали из баранины" data-price="125">
+                                        <svg class="cart-icon" viewBox="0 0 24 24">
+                                            <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                                            <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                                            <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="description">
+                            <h2 class="desc-title">ОПИСАНИЕ:</h2>
+                            <p class="desc-text">Плотно-волновые хинкали с сочной начинкой на выбор: из фермерской говядины, сыра моцарелла либо фермерской баранины и экологически чистой зелени</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="logo">MIDAS</a><p class="muted"> © 2025 MIDAS. Все права защищены.</p></div>
+            <nav class="footer-links"><a href="index.html#menu">Меню</a><a href="index.html#delivery">Доставка</a><a href="index.html#promotions">Акции</a><a href="feedback.html">Обратная связь</a><a href="index.html#contacts">Контакты</a></nav>
+            <div class="footer-contact"><a class="phone" href="tel:+74956416729">+7 (495) 641-67-29</a><p class="muted">Москва, 10:00–22:00</p></div>
+        </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header"><h3>Корзина</h3><button class="close-cart" id="closeCart">&times;</button></div>
+            <div class="cart-items" id="cartItems"><p class="empty-cart">Корзина пуста</p></div>
+            <div class="cart-footer"><div class="cart-total"><strong>Итого: <span id="cartTotal">0 ₽</span></strong></div><button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button></div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Поиск блюд</h3>
+                <button class="close-search" id="closeSearch">&times;</button>
+            </div>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Введите название блюда..." autocomplete="off">
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-placeholder">Начните вводить название блюда для поиска</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

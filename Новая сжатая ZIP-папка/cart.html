@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MIDAS — Корзина</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">MIDAS</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html#promotions" class="nav-link promo">Акции <span class="hot">🔥</span></a>
+                <div class="nav-item">
+                    <a href="hot.html" class="nav-link has-caret">Горячее</a>
+                    <div class="nav-dropdown">
+                         <a href="hot.html" class="dropdown-link">Горячие блюда</a>
+                         <a href="index.html#soups" class="dropdown-link">Супы</a>
+                         <a href="khinkali.html" class="dropdown-link">Хинкали</a>
+                    </div>
+                </div>
+                 <div class="nav-item">
+                     <a href="index.html#cold" class="nav-link has-caret">Холодное</a>
+                     <div class="nav-dropdown">
+                         <a href="index.html#cold-apps" class="dropdown-link">Закуски</a>
+                         <a href="index.html#salads" class="dropdown-link">Салаты</a>
+                     </div>
+                 </div>
+                 <a href="index.html#bakery" class="nav-link">Свежая выпечка</a>
+                 <a href="desserts.html" class="nav-link">Десерты</a>
+                 <a href="index.html#drinks" class="nav-link">Напитки</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn"><span class="i i-search"></span></button>
+                <button class="icon-btn" id="accountBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5"></circle>
+                        <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                        <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                        <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                    </svg>
+                    <span class="badge" id="cartBadge">5</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="cart-hero">
+            <div class="container">
+                <nav class="breadcrumbs">
+                    <a href="index.html">Главная</a> / <span>Корзина</span>
+                </nav>
+                <h1 class="cart-title">Корзина <span class="cart-count">5 шт</span></h1>
+            </div>
+        </section>
+
+        <section class="cart-content">
+            <div class="container">
+                <div class="cart-layout">
+                    <div class="cart-items-section">
+                        <div class="cart-items-left" id="cartItemsList">
+                    <div class="cart-item-card">
+                        <div class="item-image">
+                            <img src="C:\Users\123\Desktop\Mask Group.png" alt="Хачапури по-аджарски" />
+                        </div>
+                        <div class="item-info">
+                            <h3 class="item-name">Хачапури по-аджарски</h3>
+                            <span class="item-weight">80 г</span>
+                        </div>
+                        <div class="item-price">425 Р</div>
+                        <div class="item-quantity">
+                            <div class="qty-controls">
+                                <button class="qty-btn minus">-</button>
+                                <span class="qty-value">1 шт</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                        </div>
+                        <div class="item-total">425 Р</div>
+                        <button class="remove-btn">&times;</button>
+                    </div>
+
+                    <div class="cart-item-card">
+                        <div class="item-image">
+                            <img src="C:\Users\123\Desktop\Mask Group (5).png" alt="Ланч низкокалорийный" />
+                        </div>
+                        <div class="item-info">
+                            <h3 class="item-name">Ланч низкокалорийный</h3>
+                            <span class="item-weight">80 г</span>
+                        </div>
+                        <div class="item-price">525 Р</div>
+                        <div class="item-quantity">
+                            <div class="qty-controls">
+                                <button class="qty-btn minus">-</button>
+                                <span class="qty-value">2 шт</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                        </div>
+                        <div class="item-total">1050 Р</div>
+                        <button class="remove-btn">&times;</button>
+                    </div>
+
+                    <div class="cart-item-card">
+                        <div class="item-image">
+                            <img src="C:\Users\123\Desktop\Mask Group (2).png" alt="Хинкали жаренные" />
+                        </div>
+                        <div class="item-info">
+                            <h3 class="item-name">Хинкали жаренные</h3>
+                            <span class="item-weight">Из баранины с таркуном, 50 г</span>
+                        </div>
+                        <div class="item-price">115 Р</div>
+                        <div class="item-quantity">
+                            <div class="qty-controls">
+                                <button class="qty-btn minus">-</button>
+                                <span class="qty-value">6 шт</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                        </div>
+                        <div class="item-total">690 Р</div>
+                        <button class="remove-btn">&times;</button>
+                    </div>
+
+                    <div class="cart-item-card">
+                        <div class="item-image">
+                            <img src="C:\Users\123\Desktop\Mask Group (15).png" alt="Оджахури из телятины" />
+                        </div>
+                        <div class="item-info">
+                            <h3 class="item-name">Оджахури из телятины</h3>
+                            <span class="item-weight">80 г</span>
+                        </div>
+                        <div class="item-price">355 Р</div>
+                        <div class="item-quantity">
+                            <div class="qty-controls">
+                                <button class="qty-btn minus">-</button>
+                                <span class="qty-value">1 шт</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                        </div>
+                        <div class="item-total">355 Р</div>
+                        <button class="remove-btn">&times;</button>
+                    </div>
+
+                    <div class="cart-item-card">
+                        <div class="item-image">
+                            <img src="C:\Users\123\Desktop\Mask Group (16).png" alt="Долма" />
+                        </div>
+                        <div class="item-info">
+                            <h3 class="item-name">Долма</h3>
+                            <span class="item-weight">С бараниной, 80 г</span>
+                        </div>
+                        <div class="item-price">490 Р</div>
+                        <div class="item-quantity">
+                            <div class="qty-controls">
+                                <button class="qty-btn minus">-</button>
+                                <span class="qty-value">1 шт</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                        </div>
+                        <div class="item-total">490 Р</div>
+                        <button class="remove-btn">&times;</button>
+                    </div>
+                        </div>
+                    </div>
+
+                    <div class="cart-summary-section">
+                        <div class="cart-summary">
+                    <div class="promo-section">
+                        <label class="promo-label">ПРИМЕНИТЬ ПРОМОКОД:</label>
+                        <div class="promo-input">
+                            <input type="text" placeholder="Введите промокод" class="promo-field">
+                            <button class="promo-btn">ПРИМЕНИТЬ</button>
+                        </div>
+                    </div>
+                    
+                            <div class="total-section">
+                                <div class="total-amount">ИТОГО К ОПЛАТЕ: <span class="total-price">2 580 Р</span></div>
+                                <a href="checkout.html" class="checkout-btn">ОФОРМИТЬ ЗАКАЗ</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="logo">MIDAS</a><p class="muted">© 2009-2025, ООО MIDAS официальный сайт</p></div>
+             <nav class="footer-links"><a href="feedback.html">Обратная связь</a><a href="index.html#delivery">Доставка</a><a href="index.html#payment">Оплата</a><a href="index.html#contacts">Контакты</a></nav>
+            <div class="footer-contact">
+                <a class="phone" href="tel:+74998416729">+7 (499) 841-67-29</a>
+                <p class="email">delivery@midas.rest</p>
+                <div class="legal-links">
+                    <a href="#">Политика конфиденциальности и оферта</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Поиск блюд</h3>
+                <button class="close-search" id="closeSearch">&times;</button>
+            </div>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Введите название блюда..." autocomplete="off">
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-placeholder">Начните вводить название блюда для поиска</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script>
+        // Direct cart page initialization to ensure it works
+        (function() {
+            function forceLoadCart() {
+                const cartItemsList = document.getElementById('cartItemsList');
+                if (!cartItemsList) return;
+                
+                console.log('=== FORCE LOADING CART PAGE ===');
+                
+                // Load cart from localStorage
+                let cart = [];
+                try {
+                    const saved = localStorage.getItem('midas_cart');
+                    if (saved && saved !== 'null' && saved !== 'undefined' && saved !== '' && saved !== '[]') {
+                        cart = JSON.parse(saved);
+                        console.log('Force load: Cart loaded:', cart);
+                    }
+                } catch(e) {
+                    console.error('Force load: Error:', e);
+                }
+                
+                // If cart is empty, show empty message
+                if (!cart || !Array.isArray(cart) || cart.length === 0) {
+                    cartItemsList.innerHTML = `
+                        <div class="cart-empty">
+                            <h3>Корзина пуста</h3>
+                            <p>Добавьте блюда из нашего меню</p>
+                            <a href="index.html" class="btn">Перейти к меню</a>
+                        </div>
+                    `;
+                    
+                    // Update total
+                    const totalPriceEl = document.querySelector('.total-price');
+                    if (totalPriceEl) {
+                        totalPriceEl.textContent = '0 Р';
+                    }
+                    return;
+                }
+                
+                // Update global cart
+                if (window.cart !== undefined) {
+                    window.cart = cart;
+                }
+                
+                // Force reload using script.js function if available
+                if (typeof loadCartPage === 'function') {
+                    console.log('Calling loadCartPage()');
+                    loadCartPage();
+                }
+            }
+            
+            // Call when DOM is ready
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', forceLoadCart);
+            } else {
+                forceLoadCart();
+            }
+            
+            // Also call after a delay
+            setTimeout(forceLoadCart, 200);
+            setTimeout(forceLoadCart, 500);
+        })();
+    </script>
+</body>
+</html>

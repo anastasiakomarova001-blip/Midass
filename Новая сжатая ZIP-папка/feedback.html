@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MIDAS — Обратная связь</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">MIDAS</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html#promotions" class="nav-link promo">Акции <span class="hot">🔥</span></a>
+                <a href="index.html#menu" class="nav-link">Меню</a>
+                <a href="#" class="nav-link">Заказы</a>
+                <a href="#" class="nav-link">Оплата</a>
+                <a href="#" class="nav-link">Доставка</a>
+                <a href="index.html#contacts" class="nav-link">Контакты</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn"><span class="i i-search"></span></button>
+                <button class="icon-btn" id="accountBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5"></circle>
+                        <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                        <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                        <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                    </svg>
+                    <span class="badge" id="cartBadge">0</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="feedback-hero">
+            <div class="container">
+                <h1 class="feedback-title">Обратная связь</h1>
+                <nav class="breadcrumbs">
+                    <a href="index.html">Главная</a> / 
+                    <span>Обратная связь</span>
+                </nav>
+            </div>
+        </section>
+
+        <section class="feedback-content">
+            <div class="container">
+                <div class="feedback-layout">
+                    <div class="feedback-form-section">
+                        <form id="feedbackForm" class="feedback-form">
+                            <div class="form-group">
+                                <label class="form-label">Ваш вопрос, отзыв или пожелание</label>
+                                <textarea class="form-textarea feedback-message" name="message" placeholder="Опишите ваш вопрос, отзыв или пожелание" required></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Email для получения ответа</label>
+                                <input type="email" class="form-input feedback-email" name="email" placeholder="your@email.com" required>
+                            </div>
+                            
+                            <button type="submit" class="feedback-submit-btn">ОТПРАВИТЬ</button>
+                        </form>
+                    </div>
+
+                    <div class="feedback-visual">
+                        <div class="dessert-plates">
+                            <div class="plate plate-1">
+                                <div class="plate-content">
+                                    <div class="dessert dessert-1">
+                                        <div class="dessert-base"></div>
+                                        <div class="dessert-topping"></div>
+                                        <div class="berries">
+                                            <div class="berry berry-blue"></div>
+                                            <div class="berry berry-red"></div>
+                                            <div class="berry berry-blue"></div>
+                                        </div>
+                                    </div>
+                                    <div class="fork"></div>
+                                    <div class="cocoa-dust"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="plate plate-2">
+                                <div class="plate-content">
+                                    <div class="dessert dessert-2">
+                                        <div class="cake-slice"></div>
+                                        <div class="berries">
+                                            <div class="berry berry-blue"></div>
+                                            <div class="berry berry-red"></div>
+                                        </div>
+                                    </div>
+                                    <div class="fork"></div>
+                                    <div class="cocoa-dust"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="logo">MIDAS</a>
+                <p class="muted">© 2000-2005.000 MIDAS, официальный сайт</p>
+            </div>
+            <nav class="footer-links">
+                <a href="feedback.html">Обратная связь</a>
+                <a href="#">Доставка</a>
+                <a href="#">Оплата</a>
+                <a href="#">Контакты</a>
+            </nav>
+            <div class="footer-contact">
+                <a class="phone" href="tel:+74996416729">+7 (499) 641-67-29</a>
+                <p class="contact-text">связаться с нами</p>
+                <div class="legal-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Поиск блюд</h3>
+                <button class="close-search" id="closeSearch">&times;</button>
+            </div>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Введите название блюда..." autocomplete="off">
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-placeholder">Начните вводить название блюда для поиска</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

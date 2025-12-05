@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Административная панель — MIDAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+    <!-- Login Screen (hidden - no authentication required) -->
+    <div class="admin-login" id="adminLogin" style="display: none;">
+        <div class="login-container">
+            <div class="login-card">
+                <h1 class="login-title">Административная панель</h1>
+                <p class="login-subtitle">Вход только для персонала</p>
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label class="form-label">Логин</label>
+                        <input type="text" id="adminUsername" class="form-input" required autocomplete="username">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Пароль</label>
+                        <input type="password" id="adminPassword" class="form-input" required autocomplete="current-password">
+                    </div>
+                    <button type="submit" class="btn btn-primary login-btn">Войти</button>
+                    <p class="login-error" id="loginError"></p>
+                </form>
+                <div class="login-footer">
+                    <a href="index.html" class="back-link">← Вернуться на сайт</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div class="admin-dashboard" id="adminDashboard">
+        <header class="admin-header">
+            <div class="container">
+                <div class="admin-header-content">
+                    <div class="admin-header-left">
+                        <h1 class="admin-logo">MIDAS Admin</h1>
+                    </div>
+                    <div class="admin-header-right">
+                        <span class="admin-user" id="adminUserDisplay">Персонал</span>
+                        <a href="index.html" class="back-link" style="color: #9aa4b2; font-size: 14px;">← На сайт</a>
+                        <button class="btn btn-small logout-btn" id="logoutBtn">Выйти</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="admin-main">
+            <div class="container">
+                <!-- Navigation Tabs -->
+                <nav class="admin-tabs">
+                    <button class="admin-tab-btn active" data-tab="stats">Статистика</button>
+                    <button class="admin-tab-btn" data-tab="promotions">Акции</button>
+                    <button class="admin-tab-btn" data-tab="orders">Заказы</button>
+                    <button class="admin-tab-btn" data-tab="feedback">Отзывы</button>
+                    <button class="admin-tab-btn" data-tab="menu">Меню</button>
+                </nav>
+
+                <!-- Stats Tab -->
+                <div class="admin-tab-content active" id="statsTab">
+                    <h2 class="admin-section-title">Статистика</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">📊</div>
+                            <div class="stat-info">
+                                <h3 class="stat-label">Всего заказов</h3>
+                                <p class="stat-value" id="totalOrders">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">💰</div>
+                            <div class="stat-info">
+                                <h3 class="stat-label">Выручка</h3>
+                                <p class="stat-value" id="totalRevenue">0 ₽</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-info">
+                                <h3 class="stat-label">Посетители</h3>
+                                <p class="stat-value" id="totalVisitors">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🔥</div>
+                            <div class="stat-info">
+                                <h3 class="stat-label">Активных акций</h3>
+                                <p class="stat-value" id="activePromotions">0</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-section">
+                        <h3 class="stats-subtitle">Последние заказы</h3>
+                        <div class="recent-orders" id="recentOrders">
+                            <p class="empty-state">Заказов пока нет</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Promotions Tab -->
+                <div class="admin-tab-content" id="promotionsTab">
+                    <div class="admin-section-header">
+                        <h2 class="admin-section-title">Управление акциями</h2>
+                        <button class="btn btn-primary" id="addPromotionBtn">+ Добавить акцию</button>
+                    </div>
+                    
+                    <div class="promotions-list" id="promotionsList">
+                        <p class="empty-state">Акций пока нет. Добавьте первую акцию.</p>
+                    </div>
+                </div>
+
+                <!-- Orders Tab -->
+                <div class="admin-tab-content" id="ordersTab">
+                    <h2 class="admin-section-title">Заказы</h2>
+                    <div class="orders-filters">
+                        <select id="orderStatusFilter" class="form-input filter-select">
+                            <option value="all">Все статусы</option>
+                            <option value="pending">В обработке</option>
+                            <option value="preparing">Готовится</option>
+                            <option value="delivering">Доставляется</option>
+                            <option value="completed">Завершен</option>
+                            <option value="cancelled">Отменен</option>
+                        </select>
+                    </div>
+                    <div class="orders-list-admin" id="ordersListAdmin">
+                        <p class="empty-state">Заказов пока нет</p>
+                    </div>
+                </div>
+
+                <!-- Feedback Tab -->
+                <div class="admin-tab-content" id="feedbackTab">
+                    <h2 class="admin-section-title">Отзывы и обратная связь</h2>
+                    <div class="feedback-list" id="feedbackList">
+                        <p class="empty-state">Отзывов пока нет</p>
+                    </div>
+                </div>
+
+                <!-- Menu Tab -->
+                <div class="admin-tab-content" id="menuTab">
+                    <div class="admin-section-header">
+                        <h2 class="admin-section-title">Управление меню</h2>
+                        <button class="btn btn-primary" id="addDishBtn">+ Добавить блюдо</button>
+                    </div>
+                    <div class="menu-admin-list" id="menuAdminList">
+                        <p class="empty-state">Загрузка меню...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal for Add/Edit Promotion -->
+    <div class="admin-modal" id="promotionModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="promotionModalTitle">Добавить акцию</h3>
+                <button class="modal-close" id="closePromotionModal">&times;</button>
+            </div>
+            <form id="promotionForm" class="modal-form">
+                <input type="hidden" id="promotionId">
+                <div class="form-group">
+                    <label class="form-label">Название акции</label>
+                    <input type="text" id="promotionTitle" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Описание</label>
+                    <textarea id="promotionDescription" class="form-input" rows="3"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Скидка (%)</label>
+                        <input type="number" id="promotionDiscount" class="form-input" min="0" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Статус</label>
+                        <select id="promotionStatus" class="form-input">
+                            <option value="active">Активна</option>
+                            <option value="inactive">Неактивна</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">
+                        <input type="checkbox" id="promotionFeatured"> Отображать на главной
+                    </label>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelPromotion">Отмена</button>
+                    <button type="submit" class="btn btn-primary">Сохранить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal for Add/Edit Dish -->
+    <div class="admin-modal" id="dishModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="dishModalTitle">Добавить блюдо</h3>
+                <button class="modal-close" id="closeDishModal">&times;</button>
+            </div>
+            <form id="dishForm" class="modal-form">
+                <input type="hidden" id="dishId">
+                <div class="form-group">
+                    <label class="form-label">Название блюда</label>
+                    <input type="text" id="dishName" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Описание</label>
+                    <textarea id="dishDescription" class="form-input" rows="3"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Цена (₽)</label>
+                        <input type="number" id="dishPrice" class="form-input" min="0" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Вес (г)</label>
+                        <input type="number" id="dishWeight" class="form-input" min="0">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Категория</label>
+                    <select id="dishCategory" class="form-input">
+                        <option value="hot">Горячее</option>
+                        <option value="soups">Супы</option>
+                        <option value="khinkali">Хинкали</option>
+                        <option value="cold">Холодное</option>
+                        <option value="salads">Салаты</option>
+                        <option value="bakery">Выпечка</option>
+                        <option value="desserts">Десерты</option>
+                        <option value="drinks">Напитки</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">URL изображения</label>
+                    <input type="text" id="dishImage" class="form-input" placeholder="C:\Users\123\Desktop\Mask Group.png">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelDish">Отмена</button>
+                    <button type="submit" class="btn btn-primary">Сохранить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="script.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
+

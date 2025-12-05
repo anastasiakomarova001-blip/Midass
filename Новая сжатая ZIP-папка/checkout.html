@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Оформление заказа — MIDAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">MIDAS</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html#promotions" class="nav-link promo">Акции <span class="hot">🔥</span></a>
+                <div class="nav-item">
+                    <a href="hot.html" class="nav-link has-caret">Горячее</a>
+                    <div class="nav-dropdown">
+                        <a href="hot.html" class="dropdown-link">Горячие блюда</a>
+                        <a href="index.html#soups" class="dropdown-link">Супы</a>
+                        <a href="khinkali.html" class="dropdown-link">Хинкали</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="index.html#cold" class="nav-link has-caret">Холодное</a>
+                    <div class="nav-dropdown">
+                        <a href="index.html#cold-apps" class="dropdown-link">Закуски</a>
+                        <a href="index.html#salads" class="dropdown-link">Салаты</a>
+                    </div>
+                </div>
+                <a href="index.html#bakery" class="nav-link">Свежая выпечка</a>
+                <a href="desserts.html" class="nav-link">Десерты</a>
+                <a href="index.html#drinks" class="nav-link">Напитки</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn"><span class="i i-search"></span></button>
+                <button class="icon-btn" id="accountBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5"></circle>
+                        <path d="M6.5 18.5a5.5 5.5 0 0 1 11 0" fill="none"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 10h12l-1.2 6H7.2L6 10Z" fill="none"></path>
+                        <path d="M8 10 10 6M16 10 14 6" fill="none"></path>
+                        <path d="M9 13h6M8.5 15h7" fill="none"></path>
+                    </svg>
+                    <span class="badge" id="cartBadge">0</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="checkout-hero">
+            <div class="container">
+                <h1 class="checkout-title">Оформление заказа</h1>
+                <div class="breadcrumbs">
+                    <a href="index.html">Главная</a> / <a href="cart.html">Корзина</a> / Оформление заказа
+                </div>
+            </div>
+        </section>
+
+        <section class="checkout-content">
+            <div class="container">
+                <div class="checkout-layout">
+                    <div class="checkout-form">
+                        <form id="checkoutForm">
+                            <div class="form-section">
+                                <h2 class="section-number">1. КОНТАКТНЫЕ ДАННЫЕ</h2>
+                                <p class="section-description">Укажите ваши контактные данные для связи</p>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Имя *</label>
+                                    <input type="text" name="name" class="form-input" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Телефон *</label>
+                                    <input type="tel" name="phone" class="form-input" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" name="email" class="form-input">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Количество персон</label>
+                                    <input type="number" name="persons" class="form-input form-input-small" value="1" min="1">
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h2 class="section-number">2. ДОСТАВКА</h2>
+                                <p class="section-description">Выберите способ получения заказа</p>
+                                
+                                <div class="delivery-options">
+                                    <div class="delivery-option">
+                                        <input type="radio" name="delivery" value="contactless" id="delivery1" checked>
+                                        <label for="delivery1" class="delivery-card">
+                                            <div class="delivery-header">
+                                                <span class="delivery-title">Бесконтактная доставка</span>
+                                                <span class="delivery-price">Бесплатно</span>
+                                            </div>
+                                            <p class="delivery-description">Доставим заказ до двери, оставим на пороге</p>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="delivery-option">
+                                        <input type="radio" name="delivery" value="pickup" id="delivery2">
+                                        <label for="delivery2" class="delivery-card">
+                                            <div class="delivery-header">
+                                                <span class="delivery-title">Самовывоз</span>
+                                                <span class="delivery-price">Бесплатно</span>
+                                            </div>
+                                            <p class="delivery-description">Заберите заказ в нашем ресторане</p>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="address-section">
+                                    <h3 class="address-title">Адрес доставки</h3>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label class="form-label">Улица</label>
+                                            <input type="text" name="street" class="form-input">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Дом</label>
+                                            <input type="text" name="house" class="form-input form-input-small">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Квартира</label>
+                                            <input type="text" name="apartment" class="form-input form-input-small">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h2 class="section-number">3. ОПЛАТА</h2>
+                                <p class="section-description">Выберите способ оплаты</p>
+                                
+                                <div class="payment-options">
+                                    <div class="payment-option">
+                                        <input type="radio" name="payment" value="card" id="payment1" checked>
+                                        <label for="payment1" class="payment-card">
+                                            <div class="payment-title">Банковской картой</div>
+                                            <div class="payment-logos">
+                                                <span class="payment-logo">VISA</span>
+                                                <span class="payment-logo">MASTERCARD</span>
+                                                <span class="payment-logo">МИР</span>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="payment-option">
+                                        <input type="radio" name="payment" value="cash" id="payment2">
+                                        <label for="payment2" class="payment-card">
+                                            <div class="payment-title">Наличными</div>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <div class="form-group">
+                                    <label class="form-label">Комментарий к заказу</label>
+                                    <textarea name="comment" class="form-textarea" placeholder="Дополнительные пожелания к заказу"></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="checkout-submit-btn">ОФОРМИТЬ ЗАКАЗ</button>
+                        </form>
+                    </div>
+
+                    <div class="order-summary">
+                        <h3>Ваш заказ</h3>
+                        <div class="summary-items" id="summaryItems">
+                            <!-- Order items will be populated by JavaScript -->
+                        </div>
+                        <div class="summary-total">
+                            <div class="total-amount">
+                                Итого: <span class="total-price">0 Р</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="logo">MIDAS</a><p class="muted">© 2009-2025, ООО MIDAS официальный сайт</p></div>
+            <nav class="footer-links"><a href="feedback.html">Обратная связь</a><a href="index.html#delivery">Доставка</a><a href="index.html#payment">Оплата</a><a href="index.html#contacts">Контакты</a></nav>
+            <div class="footer-contact">
+                <a class="phone" href="tel:+74998416729">+7 (499) 841-67-29</a>
+                <p class="email">delivery@midas.rest</p>
+                <div class="legal-links">
+                    <a href="#">Политика конфиденциальности и оферта</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Поиск блюд</h3>
+                <button class="close-search" id="closeSearch">&times;</button>
+            </div>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Введите название блюда..." autocomplete="off">
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-placeholder">Начните вводить название блюда для поиска</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script>
+        // Direct initialization to ensure cart loads on checkout page
+        (function initCheckoutCart() {
+            function loadCartToCheckout() {
+                const summaryItems = document.getElementById('summaryItems');
+                const totalElement = document.querySelector('.summary-total .total-price') || document.querySelector('.total-price');
+                
+                if (!summaryItems) {
+                    console.warn('summaryItems not found');
+                    return;
+                }
+                
+                // Load cart from localStorage
+                let cart = [];
+                try {
+                    const saved = localStorage.getItem('midas_cart');
+                    if (saved && saved !== 'null' && saved !== 'undefined' && saved !== '') {
+                        cart = JSON.parse(saved);
+                    }
+                } catch(e) {
+                    console.error('Error loading cart:', e);
+                }
+                
+                console.log('Cart loaded:', cart);
+                
+                // If cart is empty
+                if (!cart || !Array.isArray(cart) || cart.length === 0) {
+                    summaryItems.innerHTML = '<p class="empty-cart">Корзина пуста</p>';
+                    if (totalElement) totalElement.textContent = '0 Р';
+                    return;
+                }
+                
+                // Image map
+                const imageMap = {
+                    'Хачапури по-аджарски': 'C:\\Users\\123\\Desktop\\Mask Group.png',
+                    'Хачапури по аджарски': 'C:\\Users\\123\\Desktop\\Mask Group.png',
+                    'Хачапури по-мегрельски': 'C:\\Users\\123\\Desktop\\Mask Group (4).png',
+                    'Хачапури': 'C:\\Users\\123\\Desktop\\Mask Group.png',
+                    'Хинкали жаренные': 'C:\\Users\\123\\Desktop\\Mask Group (2).png',
+                    'Хинкали традиционные': 'C:\\Users\\123\\Desktop\\Mask Group (2).png',
+                    'Хинкали': 'C:\\Users\\123\\Desktop\\Mask Group (2).png',
+                    'Хинкали с сыром': 'C:\\Users\\123\\Desktop\\Mask Group (2).png',
+                    'Хинкали из баранины': 'C:\\Users\\123\\Desktop\\Mask Group (2).png',
+                    'Ланч низкокалорийный': 'C:\\Users\\123\\Desktop\\Mask Group (5).png',
+                    'Ланч': 'C:\\Users\\123\\Desktop\\Mask Group (5).png',
+                    'Оджахури из телятины': 'C:\\Users\\123\\Desktop\\Mask Group (15).png',
+                    'Долма': 'C:\\Users\\123\\Desktop\\Mask Group (16).png',
+                    'Котлета с картофелем по-деревенски': 'C:\\Users\\123\\Desktop\\Mask Group (6).png',
+                    'Чихохбили': 'C:\\Users\\123\\Desktop\\Mask Group (17).png',
+                    'Лобио по-имеретински': 'C:\\Users\\123\\Desktop\\Mask Group (18).png',
+                    'Стейк из лосося с овощами': 'C:\\Users\\123\\Desktop\\Mask Group (5).png',
+                    'Наполеон': 'C:\\Users\\123\\Desktop\\Mask Group.png',
+                    'Медовик': 'C:\\Users\\123\\Desktop\\Mask Group (5).png',
+                    'Тирамису': 'C:\\Users\\123\\Desktop\\Mask Group (2).png',
+                    'Чизкейк': 'C:\\Users\\123\\Desktop\\Mask Group (15).png',
+                    'Павлова': 'C:\\Users\\123\\Desktop\\Mask Group (16).png',
+                    'Шоколадный фондан': 'C:\\Users\\123\\Desktop\\Mask Group (17).png',
+                    'Крем-брюле': 'C:\\Users\\123\\Desktop\\Mask Group (18).png',
+                    'Эклер с заварным кремом': 'C:\\Users\\123\\Desktop\\Mask Group (6).png',
+                    'В корзину': 'C:\\Users\\123\\Desktop\\Mask Group.png'
+                };
+                
+                // Render items
+                let total = 0;
+                const itemsHTML = cart.map(item => {
+                    if (!item || !item.name) return '';
+                    
+                    const price = Number(item.price) || 0;
+                    const qty = Number(item.quantity) || 0;
+                    const itemTotal = price * qty;
+                    total += itemTotal;
+                    
+                    const imagePath = imageMap[item.name] || imageMap[item.name.trim()] || 'C:\\Users\\123\\Desktop\\Mask Group.png';
+                    
+                    return `
+                        <div class="summary-item">
+                            <img src="${imagePath}" alt="${item.name}" class="summary-image">
+                            <div class="summary-info">
+                                <h4 class="summary-name">${item.name}</h4>
+                                <span class="summary-quantity">${qty} шт</span>
+                            </div>
+                            <span class="summary-price">${itemTotal.toLocaleString('ru-RU')} Р</span>
+                        </div>
+                    `;
+                }).filter(html => html !== '').join('');
+                
+                summaryItems.innerHTML = itemsHTML || '<p class="empty-cart">Корзина пуста</p>';
+                
+                // Update total
+                if (totalElement) {
+                    totalElement.textContent = total.toLocaleString('ru-RU') + ' Р';
+                }
+                
+                console.log('Cart rendered, total:', total);
+            }
+            
+            // Call immediately
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', loadCartToCheckout);
+            } else {
+                loadCartToCheckout();
+            }
+            
+            // Call multiple times to ensure it loads
+            setTimeout(loadCartToCheckout, 100);
+            setTimeout(loadCartToCheckout, 300);
+            setTimeout(loadCartToCheckout, 600);
+            setTimeout(loadCartToCheckout, 1000);
+            
+            // Also listen for storage events (if cart is updated from another tab)
+            window.addEventListener('storage', () => {
+                loadCartToCheckout();
+            });
+        })();
+    </script>
+</body>
+</html>
